@@ -1,0 +1,1 @@
+Spatial analysis and multiple regression conducted on QGIS via Geographic Information Systems operations surveying 88 Houston Super Neighborhoods (2024); final interactive web map published Fall 2026 for public access.
